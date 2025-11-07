@@ -1,0 +1,7 @@
+{
+  "name": "Cysic AI Assistant",
+  "description": "A conversational AI assistant for the Cysic web3 project, powered by the Gemini Live API. Have a natural, real-time conversation to learn about ZK hardware, prover networks, and more.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
